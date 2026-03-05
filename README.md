@@ -8,7 +8,8 @@ This project demonstrates **performance optimization techniques such as Infinite
 
 ---
 
-# 🚀 Live Features
+# 🚀 Live Demo
+🔗 Live Link: (Add your deployed Vercel link here)
 
 ## 🎥 Movie Discovery
 
